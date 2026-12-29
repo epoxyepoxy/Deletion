@@ -1,0 +1,10 @@
+{
+  "name": "مستخرج ويكيبيديا",
+  "short_name": "ويكي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#E8EDF1",
+  "theme_color": "#1B2430"
+}
